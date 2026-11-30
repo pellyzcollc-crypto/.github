@@ -43,6 +43,7 @@ Run the CLI under Node, never Bun.
 
 ## Pointers
 
+- Operator contract: `README.md` (pasted-list buyout, `compra.listo`, notebook, setup).
 - Package loop: `node_modules/@grok/agent-sdk/AGENTS.md`
 - Skills: `node_modules/@grok/agent-sdk/skills/` (`create-agent`, `deploy`, `evals`, `hillclimb`, `debug`)
 - Docs: `npx @grok/agent-sdk docs`
